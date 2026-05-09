@@ -1,5 +1,6 @@
 # AlphaForecast: Hybrid LSTM-GRU Time-Series Engine
 
+
 AlphaForecast is an end-to-end deep learning pipeline designed to predict financial market trends. Unlike standard models, this project utilizes a **Hybrid LSTM-GRU architecture** to balance long-term dependency tracking with computational efficiency.
 
 ## 🚀 The Engineering Approach
